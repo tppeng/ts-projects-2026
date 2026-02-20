@@ -4,7 +4,10 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "smoke": "tsc && node dist/smoke.js",
+    "test": "vitest run"
   },
   "keywords": [],
   "author": "",
@@ -13,7 +16,8 @@
   "devDependencies": {
     "@types/node": "^25.2.3",
     "ts-node": "^10.9.2",
-    "typescript": "^5.9.3"
+    "typescript": "^5.9.3",
+    "vitest": "^4.0.18"
   },
   "dependencies": {
     "acorn": "^8.15.0",
